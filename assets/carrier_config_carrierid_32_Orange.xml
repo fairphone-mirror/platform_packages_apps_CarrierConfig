@@ -2,14 +2,41 @@
 <carrier_config>
     <boolean name="allow_ussd_requests_via_telephony_manager_bool" value="false"/>
     <boolean name="show_4g_for_lte_data_icon_bool" value="true"/>
+    <boolean name="carrier_volte_available_bool" value="true"/>
+    <boolean name="carrier_default_wfc_ims_enabled_bool" value="true"/>
+    <boolean name="vilte_data_is_metered_bool" value="false"/>
+    <boolean name="carrier_supports_ss_over_ut_bool" value="true"/>
     <int name="maxImageHeight" value="1944"/>
     <int name="maxImageWidth" value="2592"/>
     <int name="maxMessageSize" value="614400"/>
-    <string-array name="carrier_vvm_package_name_string_array" num="1">
-        <item value="com.orange.vvm"/>
-    </string-array>
+    <string name="wifi_calling_settings_title">Appels Wi-Fi</string>
+    <string name="status_hint_label_wifi_call">Appels Wi-Fi</string>
     <string-array name="carrier_certificate_string_array" num="1">
       <item value="b67affcda89e3193b1595036d7c6cdbe22be5ca24c9f6cf93fc6b48f91d7310d:com.orange.phone,com.orange.orangeetmoi,com.orange.mysosh,com.orange.obl,com.orange.orangepro,com.orange.update"/>
     </string-array>
     <string name="config_plans_package_override_string">com.orange.orangeetmoi</string>
+
+    <!-- Orange customize -->
+    <boolean name="orange_new_feature_enabled" value="true" />
+
+    <string-array name="bookmarks"  num="12">
+        <item value="Orange"/>
+        <item value="http://www.orange.fr"/>
+        <item value="Actualités"/>
+        <item value="https://actu.orange.fr"/>
+        <item value="Météo"/>
+        <item value="https://meteo.orange.fr"/>
+        <item value="Jeux"/>
+        <item value="http://jeux.mob1.orange.fr"/>
+        <item value="Sports"/>
+        <item value="https://sports.orange.fr"/>
+        <item value="Orange Entreprise"/>
+        <item value="http://businesslounge.orange.fr"/>
+    </string-array>
+    <string name="home_page">https://www.orange.fr</string>
+    <string name="bookmarks_folder_name">Orange Favoris</string>
+    <string-array name="carrier_preinstall"  num="2">
+        <item value="com.orange.aura.oobe"/>
+        <item value="com.orange.update"/>
+    </string-array>
 </carrier_config>
