@@ -10,6 +10,8 @@
         <string name="time_format">24</string>
         <boolean name="bluetooth_default_on" value="true"/>
 
+        <boolean name="sms_cell_broadcast_enabled" value="false" />
+
         <!-- ECC list with SIM -->
         <string-array name="ecc_num_list_array" num="2">
             <item value="112"/>
