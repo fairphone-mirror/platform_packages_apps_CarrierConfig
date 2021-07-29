@@ -11,10 +11,8 @@
         <string name="time_format">24</string>
         <boolean name="bluetooth_default_on" value="true"/>
 
-        <!-- // default turn off Cell Broadcast
-        <string-array name="cell_broadcast_channels_array" num="0">
-        </string-array>
-        -->
+            <!-- default turn off Cell Broadcast -->
+        <boolean name="sms_cell_broadcast_enabled" value="false" />
 
         <!-- ECC list with SIM -->
         <string-array name="ecc_num_list_array" num="2">
