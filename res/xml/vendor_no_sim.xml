@@ -13,12 +13,6 @@
 
             <!-- default turn off Cell Broadcast -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
-
-        <!-- ECC list with SIM -->
-        <string-array name="ecc_num_list_array" num="2">
-            <item value="112"/>
-            <item value="911"/>
-        </string-array>
     </carrier_config>
     <!-- add by T2M.dengxiangyu for FP4-61 2021-06-25 end -->
 </carrier_config_list>
