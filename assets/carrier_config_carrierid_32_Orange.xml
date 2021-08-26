@@ -9,7 +9,8 @@
     <int name="maxImageHeight" value="1944"/>
     <int name="maxImageWidth" value="2592"/>
     <int name="maxMessageSize" value="614400"/>
-    <string-array name="carrier_vvm_package_name_string_array" num="1">
+    <!-- FP4-2252 remove by renjie.zhang-->
+    <!--<string-array name="carrier_vvm_package_name_string_array" num="1">
         <item value="com.orange.vvm"/>
-    </string-array>
+    </string-array>-->
 </carrier_config>
