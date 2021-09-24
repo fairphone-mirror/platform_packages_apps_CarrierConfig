@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <carrier_config>
     <boolean name="display_hd_audio_property_bool" value="false"/>
+    <!-- cdnr display -->
+    <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
+    <int name="spn_display_condition_override_int" value="4"/>
 </carrier_config>
