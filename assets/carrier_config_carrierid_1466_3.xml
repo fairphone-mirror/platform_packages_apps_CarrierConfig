@@ -2,4 +2,9 @@
 <carrier_config>
     <boolean name="show_4g_for_lte_data_icon_bool" value="true"/>
     <boolean name="editable_voicemail_number_bool" value="true"/>
+    <!--  modify by T2M.zhang renjie for FP4-2900 21-9-13 begin -->
+    <boolean name="carrier_name_override_bool" value="true"/>
+    <string name="carrier_name_string">3 DK</string>
+    <!--  modify by T2M.zhang renjie for FP4-2900 21-9-13 end -->
+
 </carrier_config>

@@ -2,10 +2,17 @@
 <carrier_config>
     <boolean name="allow_ussd_requests_via_telephony_manager_bool" value="false"/>
     <boolean name="show_4g_for_lte_data_icon_bool" value="true"/>
+    <boolean name="carrier_volte_available_bool" value="true"/>
+    <boolean name="carrier_default_wfc_ims_enabled_bool" value="true"/>
+    <boolean name="vilte_data_is_metered_bool" value="false"/>
+    <boolean name="carrier_supports_ss_over_ut_bool" value="true"/>
     <int name="maxImageHeight" value="1944"/>
     <int name="maxImageWidth" value="2592"/>
     <int name="maxMessageSize" value="614400"/>
-    <string-array name="carrier_vvm_package_name_string_array" num="1">
+    <string name="wifi_calling_settings_title">Appels Wi-Fi</string>
+    <string name="status_hint_label_wifi_call">Appels Wi-Fi</string>
+    <!-- FP4-2252 remove by renjie.zhang-->
+    <!--<string-array name="carrier_vvm_package_name_string_array" num="1">
         <item value="com.orange.vvm"/>
-    </string-array>
+    </string-array>-->
 </carrier_config>
