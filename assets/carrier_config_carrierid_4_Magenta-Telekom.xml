@@ -5,4 +5,7 @@
         <item value="191A9C9711282CCD1133C9F9EFA7D1077BCAAFB99E379A438207EE0D86218917:de.telekom.tsc"/>
         <item value="EE403A97B076CDEA7A8E8E9BC8011C0A45CEC08905F400EBECE62C946614977D:de.telekom.appstarter"/>
     </string-array>
+    <!-- cdnr display -->
+    <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
+    <int name="spn_display_condition_override_int" value="4"/>
 </carrier_config>
