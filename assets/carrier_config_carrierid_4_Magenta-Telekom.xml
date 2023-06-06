@@ -8,4 +8,8 @@
         <item value="D2CB8644879FEC7DD2556673ADAF8F68899A4F2A93EEE14AD9482247B16AD02F:de.telekom.smartcredentials.entitlements"/>
         <item value="FFEE87CCC88845E8918C7271318A9B3A9F4222F8D71F1D84D1B0C88789147F03:de.telekom.tsc,de.telekom.appstarter,de.telekom.smartcredentials.entitlements"/>
     </string-array>
+
+    <!-- cdnr display -->
+    <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
+    <int name="spn_display_condition_override_int" value="4"/>
 </carrier_config>
