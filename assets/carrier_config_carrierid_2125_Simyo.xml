@@ -26,5 +26,10 @@
     <string-array name="carrier_preinstall"  num="2">
         <item value="com.orange.aura.oobe"/>
         <item value="com.orange.update"/>
+    </string-array>        
+    <string-array name="bookmarks"  num="2">
+        <item value="SIMYO"/>
+        <item value="https://www.simyo.es/"/>
     </string-array>
+    <string name="bookmarks_folder_name">Simyo</string>
 </carrier_config>
