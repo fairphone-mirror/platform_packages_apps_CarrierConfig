@@ -23,8 +23,4 @@
         <item value="214020"/>
         <item value="214021"/>
     </string-array>
-    <string-array name="carrier_preinstall"  num="2">
-        <item value="com.orange.aura.oobe"/>
-        <item value="com.orange.update"/>
-    </string-array>
 </carrier_config>
