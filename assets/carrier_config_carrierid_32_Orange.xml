@@ -20,6 +20,9 @@
     </string-array>
     <string name="config_plans_package_override_string">com.orange.orangeetmoi</string>
     
+    <!-- Orange customize -->
+    <boolean name="orange_new_feature_enabled" value="true" />
+    
     <string-array name="bookmarks"  num="12">
         <item value="Orange"/>
         <item value="http://www.orange.fr"/>
