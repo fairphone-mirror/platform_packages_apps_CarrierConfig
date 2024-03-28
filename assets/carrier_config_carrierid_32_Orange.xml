@@ -17,6 +17,7 @@
     <!-- Orange customize -->
     <boolean name="orange_new_feature_enabled" value="false" />
     <boolean name="orange_settings_feature_enabled" value="true" />
+    <boolean name="show_wfc_location_privacy_policy_bool" value="true"/>
 
     <string-array name="bookmarks"  num="12">
         <item value="Orange"/>
