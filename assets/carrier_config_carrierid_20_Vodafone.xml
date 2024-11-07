@@ -6,4 +6,6 @@
     <int name="maxImageWidth" value="2592"/>
     <int name="default_mtu_int" value="1358"/>
     <string name="default_vm_number_string">+31654501233</string>
+    <!--[BUG]-Modify by shaopan.tang 2024-05-13 FP5V-228 Porting from FP5U-541 voicemail icon alert notification should not be removed -->
+    <boolean name="voicemail_notification_persistent_bool" value="true"/>
 </carrier_config>
